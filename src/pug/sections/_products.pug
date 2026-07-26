@@ -1,0 +1,35 @@
+section.products
+	.products__inner
+		h2.products__title Популярные модели
+		// три product-карточки (BS ulta)
+		.products__grid
+			- const cards = [1, 2, 3]
+			each c in cards
+				article.products__card
+					.products__photo-wrap
+						img.products__photo(src="img/products/product-bs-ulta.png" alt="Интерактивная панель BS ulta" loading="lazy")
+					.products__info
+						ul.products__tags
+							li.products__tag Школа
+							li.products__tag Реестровое
+							li.products__tag Умная панель
+						h3.products__name BS ulta
+						ul.products__specs
+							li.products__spec
+								span.products__spec-label Диагональ экрана:
+								span.products__spec-value 43 дюймов
+							li.products__spec
+								span.products__spec-label Одновременное пользование:
+								span.products__spec-value На 20 касаний
+							li.products__spec
+								span.products__spec-label Оперативная память:
+								span.products__spec-value 4 Гб
+							li.products__spec
+								span.products__spec-label Хранилище:
+								span.products__spec-value 32 Гб
+							li.products__spec
+								span.products__spec-label ОС:
+								span.products__spec-value Android 13.0
+						.products__btns
+							a.products__btn.products__btn--filled(href="#consult") Получить консультацию
+							a.products__btn.products__btn--outline(href="#") Подробнее

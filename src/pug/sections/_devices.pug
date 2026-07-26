@@ -1,0 +1,49 @@
+section.devices
+	.devices__inner
+		// таб-меню категорий (первая — активная)
+		ul.devices__tabs
+			li.devices__tab.devices__tab--active(role="button" tabindex="0" data-subtitle="Интерактивные панели Windows") Интерактивные панели
+			li.devices__tab(role="button" tabindex="0" data-subtitle="Рельсовые системы") Рельсовые системы
+			li.devices__tab(role="button" tabindex="0" data-subtitle="Уличные LED-экраны") Уличные LED-экраны
+			li.devices__tab(role="button" tabindex="0" data-subtitle="LED-экраны для помещений") LED-экраны для помещений
+			li.devices__tab(role="button" tabindex="0" data-subtitle="Киоски") Киоски
+		// featured-карточка товара
+		.devices__card
+			.devices__card-image
+				img(src="img/devices/device-main.png" alt="Интерактивная панель BS ulta" loading="lazy")
+			.devices__card-info
+				.devices__card-title
+					h3.devices__card-name BS ulta
+					p.devices__card-subtitle Интерактивные панели Windows
+				.devices__params
+					.devices__params-col
+						.devices__param
+							span.devices__param-bullet(aria-hidden="true")
+							span.devices__param-text Дисплей FullHD / 4K UltraHD
+						.devices__param
+							span.devices__param-bullet(aria-hidden="true")
+							span.devices__param-text Встроенная аудиосистема
+						.devices__param
+							span.devices__param-bullet(aria-hidden="true")
+							span.devices__param-text Мультитач-система#[br]до 20 одновременных касаний
+					.devices__params-col
+						.devices__param
+							span.devices__param-bullet(aria-hidden="true")
+							span.devices__param-text Яркий дисплей 400 кд/м2
+						.devices__param
+							span.devices__param-bullet(aria-hidden="true")
+							span.devices__param-text Антибликовое покрытие
+						.devices__param
+							span.devices__param-bullet(aria-hidden="true")
+							span.devices__param-text Кнопки быстрого управления
+				.devices__btns
+					a.devices__btn.devices__btn--filled(href="#catalog") Перейти в каталог
+					a.devices__btn.devices__btn--outline(href="#") Подробнее
+		// лента миниатюр товаров (первая — активная)
+		- const thumbs = [1, 2, 3, 4, 5, 6, 7]
+		.devices__thumbs
+			each t, i in thumbs
+				.devices__thumb(role="button" tabindex="0" class=(i === 0 ? 'devices__thumb--active' : ''))
+					img.devices__thumb-img(src="img/devices/device-thumb.png" alt="BS ulta" loading="lazy")
+					p.devices__thumb-name BS ulta
+					p.devices__thumb-sub Интерактивные панели Windows

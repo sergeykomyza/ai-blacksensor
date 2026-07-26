@@ -1,0 +1,28 @@
+// ШРИФТЫ
+:root {
+	--font-body: 'Inter', sans-serif;
+	--font-1: 'Inter', sans-serif;
+	--font-2: 'EuropeExt', sans-serif;
+
+	// начертания
+	--fw-regular: 400;
+	--fw-medium: 500;
+	--fw-bold: 700;
+
+	// ЦВЕТА
+	--color-main:  #262626;   // основной текст (body)
+	--color-bg:    #0d0d0d;   // тёмный фон секций/плиток
+	--color-light: #ffffff;   // белый текст на тёмном
+	--color-muted: #efefef;   // приглушённый текст на тёмном
+	--color-1:     #0d0d0d;   // бегунок скроллбара
+	--color-3:     #b0b0b0;   // трек скроллбара
+
+	// РАДИУСЫ / ОТСТУПЫ
+	--radius:    16px;
+	--radius-lg: 22px;
+	--space:     16px;
+}
+
+
+// MIXINS
+	// @mixin NAMEMIXIN
