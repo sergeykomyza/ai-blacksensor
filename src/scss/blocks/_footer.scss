@@ -1,0 +1,161 @@
+.footer {
+	padding: 74px 20px 60px;
+	background-color: var(--color-bg);
+	color: var(--color-light);
+}
+.footer__inner {
+	width: 100%;
+	max-width: 1400px;
+	margin: 0 auto;
+	display: grid;
+	grid-template-columns: 271fr 770fr 187fr;
+	column-gap: 86px;
+	align-items: start;
+}
+// бренд-колонка: лого + юр. ссылки
+.footer__brand {
+	display: flex;
+	flex-direction: column;
+	gap: 22px;
+}
+.footer__logo {
+	display: inline-block;
+	font-family: var(--font-2);
+	font-weight: var(--fw-bold);
+	font-size: 30px;
+	line-height: 1;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	color: var(--color-light);
+	transition: opacity 0.2s ease;
+	&:hover {
+		opacity: 0.8;
+	}
+}
+.footer__policy,
+.footer__copy {
+	font-family: var(--font-1);
+	font-weight: var(--fw-medium);
+	font-size: 16px;
+	line-height: 1.2;
+	color: var(--color-3);
+	transition: color 0.2s ease;
+}
+.footer__policy:hover {
+	color: var(--color-light);
+}
+// навигация — 3 колонки
+.footer__nav {
+	display: grid;
+	grid-template-columns: 226fr 226fr 318fr;
+	column-gap: 24px;
+}
+.footer__col-title {
+	margin: 0 0 22px;
+	font-family: var(--font-2);
+	font-weight: var(--fw-bold);
+	font-size: 18px;
+	line-height: 1.2;
+	color: var(--color-light);
+}
+.footer__list {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.footer__list-link {
+	font-family: var(--font-1);
+	font-weight: var(--fw-medium);
+	font-size: 16px;
+	line-height: 1.2;
+	color: var(--color-3);
+	transition: color 0.2s ease;
+	&:hover {
+		color: var(--color-light);
+	}
+}
+// колонка «О компании» — жирные ссылки без заголовка
+.footer__links {
+	display: flex;
+	flex-direction: column;
+	gap: 13px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.footer__links-link {
+	font-family: var(--font-2);
+	font-weight: var(--fw-bold);
+	font-size: 18px;
+	line-height: 1.2;
+	color: var(--color-light);
+	transition: color 0.2s ease;
+	&:hover {
+		color: var(--color-3);
+	}
+}
+// контакты — по правому краю
+.footer__contact {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: 14px;
+	text-align: right;
+}
+.footer__contact-link,
+.footer__address {
+	font-family: var(--font-1);
+	font-weight: var(--fw-regular);
+	font-size: 18px;
+	line-height: 1.2;
+	color: var(--color-light);
+	font-style: normal;
+	transition: color 0.2s ease;
+}
+.footer__contact-link:hover {
+	color: var(--color-3);
+}
+.footer__social {
+	display: flex;
+	gap: 16px;
+	margin-top: 4px;
+}
+.footer__social-link {
+	display: block;
+	color: var(--color-light);
+	transition: opacity 0.2s ease;
+	&:hover {
+		opacity: 0.7;
+	}
+	svg {
+		display: block;
+		width: 32px;
+		height: 32px;
+	}
+}
+/* FOOTER — мобильная версия */
+@media screen and (max-width: 992px) {
+	.footer {
+		padding: 56px 16px;
+	}
+	.footer__inner {
+		grid-template-columns: 1fr;
+		row-gap: 40px;
+	}
+	.footer__contact {
+		align-items: flex-start;
+		text-align: left;
+	}
+	.footer__nav {
+		grid-template-columns: 1fr 1fr;
+		row-gap: 32px;
+	}
+}
+@media screen and (max-width: 560px) {
+	.footer__nav {
+		grid-template-columns: 1fr;
+	}
+}

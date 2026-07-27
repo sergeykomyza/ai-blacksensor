@@ -1,0 +1,20 @@
+section.form
+	.form__inner
+		// декоративные фото-акценты: LED-табло слева, видеостена справа
+		img.form__photo.form__photo--left(src="img/form/form-photo-left.png" alt="" loading="lazy")
+		img.form__photo.form__photo--right(src="img/form/form-photo-right.png" alt="" loading="lazy")
+		form.form__content(action="#" method="post")
+			.form__head
+				h2.form__title Сделайте свой бизнес современным
+				p.form__subtitle С нашим оборудованием вы выйдете на новый уровень
+			.form__fields
+				label.form__field
+					input.form__input(type="text" name="name" placeholder="Ваше имя" aria-label="Ваше имя")
+				label.form__field.form__field--phone
+					span.form__phone-code +7
+					input.form__input(type="tel" name="phone" placeholder="(000) 000 00 00" aria-label="Номер телефона")
+			.form__action
+				button.form__btn(type="submit") Получить консультацию
+				p.form__consent
+					| Нажимая на кнопку, вы соглашаетесь с&nbsp;
+					a.form__link(href="#") Политикой конфиденциальности

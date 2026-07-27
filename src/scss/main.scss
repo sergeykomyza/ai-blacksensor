@@ -1073,3 +1073,271 @@ input, textarea{
 		font-size: 16px;
 	}
 }
+
+/*~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+	FORM (седьмая секция — CTA-форма)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~*/
+.form {
+	padding: 80px 20px 120px;
+}
+// карточка-баннер: тёмный фон с двумя пурпурными свечениями позади фото
+.form__inner {
+	position: relative;
+	width: 100%;
+	max-width: 1397px;
+	margin: 0 auto;
+	aspect-ratio: 1397 / 492;
+	overflow: hidden;
+	border-radius: 40px;
+	background-color: var(--color-bg);
+	background-image: url('../img/form/form-bg.png');
+	background-size: cover;
+	background-position: center;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+// декоративные фото-акценты по краям
+.form__photo {
+	position: absolute;
+	z-index: 1;
+	object-fit: cover;
+	pointer-events: none;
+}
+.form__photo--left {
+	left: 2.6%;
+	top: 5%;
+	width: 22.8%;
+	height: 87.2%;
+}
+.form__photo--right {
+	right: 3.8%;
+	top: 0;
+	width: 24.8%;
+	height: 100%;
+}
+// контент-колонка по центру карточки
+.form__content {
+	position: relative;
+	z-index: 2;
+	width: 40.8%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 24px;
+	text-align: center;
+	color: var(--color-light);
+}
+.form__head {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+}
+.form__title {
+	margin: 0;
+	font-family: var(--font-2);
+	font-weight: var(--fw-bold);
+	font-size: clamp(24px, 2.4vw, 32px);
+	line-height: 1.2;
+	text-transform: uppercase;
+	color: var(--color-light);
+}
+.form__subtitle {
+	margin: 0;
+	font-family: var(--font-1);
+	font-weight: var(--fw-regular);
+	font-size: clamp(15px, 1.4vw, 18px);
+	line-height: 1.2;
+	color: var(--color-3);
+}
+// поля
+.form__fields {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	width: 100%;
+	max-width: 292px;
+}
+.form__field {
+	display: flex;
+	align-items: center;
+	min-height: 52px;
+	padding: 0 16px;
+	background: var(--color-light);
+	border-radius: var(--radius);
+	overflow: hidden;
+}
+.form__field--phone {
+	gap: 6px;
+}
+.form__phone-code {
+	flex: none;
+	font-family: var(--font-1);
+	font-weight: var(--fw-medium);
+	font-size: 14px;
+	color: var(--color-1);
+}
+.form__input {
+	flex: 1;
+	min-width: 0;
+	width: 100%;
+	height: 100%;
+	border: none;
+	background: transparent;
+	font-family: var(--font-1);
+	font-weight: var(--fw-regular);
+	font-size: 16px;
+	color: var(--color-1);
+	&::placeholder {
+		color: var(--color-3);
+	}
+	&:focus-visible {
+		outline: 2px solid #fd159d;
+		outline-offset: 2px;
+	}
+}
+// кнопка + согласие
+.form__action {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+	width: 100%;
+}
+.form__btn {
+	width: 100%;
+	max-width: 292px;
+	min-height: 52px;
+	padding: 10px;
+	border-radius: 35px;
+	font-family: var(--font-1);
+	font-weight: var(--fw-medium);
+	font-size: 18px;
+	line-height: 1.2;
+	color: var(--color-light);
+	background-image: linear-gradient(113deg, #fd159d 11.47%, #d930c7 85.51%);
+	transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+.form__btn:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 10px 30px rgba(253, 21, 157, 0.35);
+}
+.form__btn:active {
+	transform: translateY(0);
+	opacity: 0.92;
+}
+.form__consent {
+	margin: 0;
+	max-width: 570px;
+	font-family: var(--font-1);
+	font-weight: var(--fw-regular);
+	font-size: 14px;
+	line-height: 1.2;
+	color: var(--color-3);
+}
+.form__link {
+	color: var(--color-3);
+	text-decoration: underline;
+	&:hover {
+		color: var(--color-light);
+	}
+}
+/* FORM — мобильная версия */
+@media screen and (max-width: 992px) {
+	.form {
+		padding: 56px 16px 80px;
+	}
+	.form__inner {
+		aspect-ratio: auto;
+		display: block;
+		padding: 40px 16px;
+		border-radius: 28px;
+	}
+	.form__photo {
+		display: none;
+	}
+	.form__content {
+		width: 100%;
+		max-width: 480px;
+		margin: 0 auto;
+		gap: 20px;
+	}
+	.form__title {
+		font-size: clamp(22px, 6vw, 28px);
+	}
+	.form__subtitle {
+		font-size: clamp(14px, 3.5vw, 16px);
+	}
+	.form__fields {
+		max-width: 100%;
+	}
+}
+
+/*~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+	ABOUT (восьмая секция — о компании)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~*/
+.about {
+	padding: 80px 20px 120px;
+}
+.about__inner {
+	width: 100%;
+	max-width: 1400px;
+	margin: 0 auto;
+}
+.about__title {
+	margin: 0 0 40px;
+	font-family: var(--font-2);
+	font-weight: var(--fw-bold);
+	font-size: clamp(24px, 2.4vw, 32px);
+	line-height: 1.2;
+	color: var(--color-main);
+}
+// фото слева + текст справа, текст вертикально отцентрирован по фото
+.about__body {
+	display: grid;
+	grid-template-columns: 475fr 807fr;
+	column-gap: 118px;
+	align-items: center;
+}
+.about__photo {
+	display: block;
+	width: 100%;
+	aspect-ratio: 475 / 575;
+	object-fit: cover;
+	border-radius: 24px;
+}
+.about__text {
+	font-family: var(--font-1);
+	font-weight: var(--fw-regular);
+	font-size: clamp(16px, 1.5vw, 20px);
+	line-height: 1.2;
+	color: #666;
+	p {
+		margin: 0;
+	}
+	p + p {
+		margin-top: 18px;
+	}
+}
+/* ABOUT — мобильная версия */
+@media screen and (max-width: 992px) {
+	.about {
+		padding: 56px 16px 80px;
+	}
+	.about__title {
+		margin-bottom: 24px;
+		font-size: clamp(22px, 6vw, 28px);
+	}
+	.about__body {
+		grid-template-columns: 1fr;
+		row-gap: 32px;
+	}
+	.about__photo {
+		max-width: 480px;
+		margin: 0 auto;
+	}
+	.about__text {
+		font-size: clamp(15px, 4vw, 18px);
+	}
+}
